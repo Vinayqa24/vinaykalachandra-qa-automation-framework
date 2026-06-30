@@ -1,0 +1,27 @@
+package StarPrograms;
+
+public class DuplicatecharacterinString {
+
+    public static void main(String[] args) {
+
+        String Str = "Beautiful Beach";
+
+
+        char[] carry = Str.toCharArray();
+        System.out.println("Duplicate Characters are:");
+        for (int i =0; i < Str.length(); i++)
+        {
+            for (int j = i+ 1; j < Str.length(); j++)
+            {
+
+                if (carry[i] == carry[j])
+                {
+                    System.out.print(carry[j]);
+                    break;
+                }
+            }
+
+        }
+
+    }
+}
